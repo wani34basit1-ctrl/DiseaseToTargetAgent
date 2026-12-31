@@ -74,7 +74,7 @@ def normalize_target_evidence(target, enrichment, disease_name=None):
     records = []
     symbol = _text(getattr(target, "symbol", None)) or None
     target_name = _text(getattr(target, "name", None))
-    target_id = _text(getattr(target, "id", None))
+    target_id = _text(getattr(target, "gene_id", None))
     score = getattr(target, "association_score", None)
 
     if score is not None or target_name or target_id:
